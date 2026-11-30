@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="marge">16dp</dimen>
+    <dimen name="marge_petite">8dp</dimen>
+    <dimen name="miniature">64dp</dimen>
+    <dimen name="photo_hauteur">220dp</dimen>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="accent">#FF8F00</color>
+    <color name="perdu">#D32F2F</color>
+    <color name="trouve">#2E7D32</color>
+    <color name="restitue">#757575</color>
+    <color name="hors_ligne">#B71C1C</color>
+    <color name="fond_image">#ECEFF1</color>
+    <color name="texte_secondaire">#616161</color>
+    <color name="white">#FFFFFF</color>
+</resources>

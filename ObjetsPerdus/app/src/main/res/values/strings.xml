@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Objets Perdus</string>
+
+    <!-- Liste -->
+    <string name="recherche_hint">Rechercher (titre, lieu, description…)</string>
+    <string name="declarer">+ Déclarer un objet</string>
+    <string name="liste_vide">Aucun objet trouvé.\nAppuyez sur « Déclarer » pour commencer.</string>
+    <string name="hors_ligne">Hors connexion : la recherche d\'adresse est indisponible</string>
+    <string-array name="filtres">
+        <item>Tous</item>
+        <item>Perdus</item>
+        <item>Trouvés</item>
+    </string-array>
+
+    <!-- Menus -->
+    <string name="menu_declarer">Déclarer un objet</string>
+    <string name="menu_actualiser">Actualiser</string>
+    <string name="a_propos">À propos</string>
+    <string name="modifier">Modifier</string>
+    <string name="supprimer">Supprimer</string>
+    <string name="partager">Partager</string>
+
+    <!-- Formulaire -->
+    <string name="titre_ajout">Déclarer un objet</string>
+    <string name="titre_modif">Modifier la déclaration</string>
+    <string name="type_objet">Type de déclaration</string>
+    <string name="perdu">J\'ai perdu</string>
+    <string name="trouve">J\'ai trouvé</string>
+    <string name="titre">Objet *</string>
+    <string name="titre_hint">Ex : Clés de voiture Renault</string>
+    <string name="description">Description</string>
+    <string name="description_hint">Couleur, marque, signes distinctifs…</string>
+    <string name="categorie">Catégorie</string>
+    <string name="date">Date *</string>
+    <string name="choisir_date">Choisir la date</string>
+    <string name="lieu">Lieu *</string>
+    <string name="lieu_hint">Ex : Bibliothèque, 2e étage</string>
+    <string name="ma_position">Ma position</string>
+    <string name="contact">Téléphone de contact *</string>
+    <string name="contact_hint">Ex : 0612345678</string>
+    <string name="photo">Photo</string>
+    <string name="camera">Caméra</string>
+    <string name="galerie">Galerie</string>
+    <string name="restitue">Objet restitué à son propriétaire</string>
+    <string name="enregistrer">Enregistrer</string>
+    <string-array name="categories">
+        <item>Clés</item>
+        <item>Portefeuille</item>
+        <item>Téléphone</item>
+        <item>Papiers d\'identité</item>
+        <item>Sac</item>
+        <item>Vêtement</item>
+        <item>Bijou</item>
+        <item>Électronique</item>
+        <item>Autre</item>
+    </string-array>
+
+    <!-- Détail -->
+    <string name="appeler">Appeler</string>
+    <string name="carte">Carte</string>
+    <string name="aucune_photo">Aucune photo</string>
+    <string name="badge_perdu">PERDU</string>
+    <string name="badge_trouve">TROUVÉ</string>
+    <string name="badge_restitue">RESTITUÉ</string>
+
+    <!-- Dialogues / messages -->
+    <string name="confirmer_suppression">Confirmer la suppression</string>
+    <string name="message_suppression">Voulez-vous vraiment supprimer « %1$s » ? Cette action est définitive.</string>
+    <string name="annuler">Annuler</string>
+    <string name="supprime">Déclaration supprimée</string>
+    <string name="enregistre">Déclaration enregistrée</string>
+    <string name="erreur_base">Erreur d\'accès à la base de données</string>
+    <string name="erreur_photo">Impossible d\'enregistrer la photo</string>
+    <string name="pas_de_camera">Aucune application Caméra disponible</string>
+    <string name="pas_appli">Aucune application ne peut ouvrir cette action</string>
+    <string name="localisation_refusee">Permission de localisation refusée</string>
+    <string name="localisation_desactivee">Activez la localisation (GPS) de l\'appareil</string>
+    <string name="localisation_echec">Position introuvable, réessayez</string>
+    <string name="recherche_position">Recherche de la position…</string>
+    <string name="recherche_adresse">Recherche de l\'adresse…</string>
+    <string name="pas_de_reseau">Pas de connexion Internet : coordonnées GPS conservées</string>
+    <string name="objet_introuvable">Cet objet n\'existe plus</string>
+
+    <!-- Notifications -->
+    <string name="canal_nom">Objets perdus</string>
+    <string name="canal_description">Déclarations et correspondances d\'objets</string>
+
+    <!-- À propos -->
+    <string name="a_propos_texte">Cette application permet de déclarer les objets perdus ou trouvés, avec photo, date, lieu et contact, puis de rechercher parmi les déclarations.\n\nLorsqu\'un objet trouvé ressemble à un objet perdu (même catégorie et mots communs dans le titre), une notification « Correspondance possible » est envoyée.\n\nLes données sont stockées localement (SQLite) et conservées après la fermeture de l\'application.\n\nLes adresses sont obtenues à partir de la position GPS grâce à l\'API REST Nominatim d\'OpenStreetMap (© contributeurs OpenStreetMap).</string>
+    <string name="version">Version %1$s</string>
+</resources>
